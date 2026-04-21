@@ -26,6 +26,8 @@
 > **📥 立即获取资源包：**
 > *   🍞 **面包多**：[点击购买](https://mbd.pub/o/bread/YZWckp1pbA==)（**9折优惠**）
 > *   🐟 **闲鱼**：[点击购买](https://m.tb.cn/h.iS43BKV?tk=Vn4y50rqGDt)
+>
+> （推荐使用面包多，9折优惠且可自动发货）
 
 ---
 
@@ -212,6 +214,8 @@ YOLO_cable_damage_detection/
 > **📥 立即获取资源包：**
 > *   🍞 **面包多**：[点击购买](https://mbd.pub/o/bread/YZWckp1pbA==)（**9折优惠**）
 > *   🐟 **闲鱼**：[点击购买](https://m.tb.cn/h.iS43BKV?tk=Vn4y50rqGDt)
+>
+> （推荐使用面包多，9折优惠且可自动发货）
 
 > ---
 > 
